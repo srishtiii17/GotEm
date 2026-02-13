@@ -1,0 +1,26 @@
+{
+  "795b6dc586d8964c2f222d11cd1308ec6d2b25a85788f5c74c2c89e285384cd8": {
+    "label": "REAL",
+    "score": 80.0
+  },
+  "256ac75e6033feb7b3131741433a63169812728a6f8caed8d7b8ab9bea1d3721": {
+    "label": "REAL",
+    "score": 80.0
+  },
+  "075552e3d8e080da708466f4ebc10659b8715280bbd56c7f20883055bf677e10": {
+    "label": "FAKE",
+    "score": 70.0
+  },
+  "0c0a70009422b442b2baf670e7e8e0595efd6dccc5046d056abc0dd31b6e2172": {
+    "label": "Real",
+    "score": 99.92
+  },
+  "9facb90a6814903d615e1faa0ced0c2267e8ba306373f29b0672504ba1352048": {
+    "label": "Real",
+    "score": 99.95
+  },
+  "615c756b00f441a7e60b92face682453f40e00209d4e526e4e159694ded255e5": {
+    "label": "Real",
+    "score": 94.96
+  }
+}
